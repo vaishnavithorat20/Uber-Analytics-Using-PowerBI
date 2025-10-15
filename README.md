@@ -22,7 +22,7 @@ Proud to share my latest data visualization project — Uber Data Analysis Dashb
 A comprehensive Power BI dashboard analyzing bookings, revenue, and cancellation trends to extract valuable insights.
 #PowerBI #DataAnalytics #BusinessIntelligence #Dashboard
 
-Link- 
+Link- https://github.com/vaishnavithorat20/Uber-Analytics-Using-PowerBI/blob/main/Uber_1.png
 
 
 
